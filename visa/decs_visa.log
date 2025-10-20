@@ -1,0 +1,103 @@
+2025-10-06 13:37:44,020 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-06 13:37:44,044 - INFO - DECS<->VISA start up
+2025-10-06 13:37:44,056 - INFO - Server listening: localhost:33576
+2025-10-06 13:37:44,062 - INFO - WAMP connection made
+2025-10-06 13:37:44,069 - INFO - Starting WAMP-CRA authentication on realm 'ucss' as user 'API_Controller_1'
+2025-10-06 13:37:44,073 - INFO - Established session: 4100
+2025-10-06 13:37:44,073 - INFO - Attempt to establish a controlling session
+2025-10-06 13:37:44,101 - INFO - Ready to process WAMP RPCs
+2025-10-06 13:37:47,176 - INFO - Server connection: ('127.0.0.1', 60117)
+2025-10-06 16:41:24,132 - INFO - Leaving WAMP session: wamp.close.transport_lost
+2025-10-06 16:41:24,136 - INFO - Stopping WAMP event_loop
+2025-10-20 11:32:41,536 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 11:32:41,839 - INFO - DECS<->VISA start up
+2025-10-20 11:32:41,840 - INFO - Failed to read WAMP_USER from .env .env_MS30
+2025-10-20 11:32:41,840 - INFO - Abort and exit 1
+2025-10-20 11:33:38,880 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 11:33:38,905 - INFO - DECS<->VISA start up
+2025-10-20 11:33:38,905 - INFO - Failed to read WAMP_USER from .env .env_MS30
+2025-10-20 11:33:38,905 - INFO - Abort and exit 1
+2025-10-20 14:22:53,813 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 14:23:08,758 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 14:23:08,794 - INFO - DECS<->VISA start up
+2025-10-20 14:23:08,809 - INFO - Server listening: localhost:33576
+2025-10-20 14:24:20,567 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 14:24:20,593 - INFO - DECS<->VISA start up
+2025-10-20 14:24:20,606 - INFO - Server listening: localhost:33576
+2025-10-20 14:25:01,426 - INFO - Server connection: ('127.0.0.1', 55677)
+2025-10-20 14:26:29,836 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 14:26:29,861 - INFO - DECS<->VISA start up
+2025-10-20 14:26:29,873 - INFO - Server listening: localhost:33576
+2025-10-20 14:26:29,876 - INFO - WAMP connection made
+2025-10-20 14:26:29,884 - INFO - Starting WAMP-CRA authentication on realm 'ucss' as user 'API_Controller_1'
+2025-10-20 14:26:29,889 - INFO - Established session: 5342
+2025-10-20 14:26:29,889 - INFO - Attempt to establish a controlling session
+2025-10-20 14:26:29,907 - INFO - Ready to process WAMP RPCs
+2025-10-20 14:26:40,289 - INFO - Server connection: ('127.0.0.1', 55878)
+2025-10-20 14:26:44,113 - INFO - Client disconnected
+2025-10-20 14:27:08,739 - INFO - Server connection: ('127.0.0.1', 58489)
+2025-10-20 14:27:08,777 - INFO - WAMP call ApplicationError: wamp.error.invalid_uri: 
+2025-10-20 14:27:08,778 - INFO - WAMP error: ApplicationError(error=<wamp.error.invalid_uri>, args=[], kwargs={}, enc_algo=None, callee=None, callee_authid=None, callee_authrole=None, forward_for=None)
+2025-10-20 14:27:08,778 - INFO - WAMP closing session
+2025-10-20 14:27:08,791 - INFO - Leaving WAMP session: wamp.error.goodbye_and_out
+2025-10-20 14:27:09,293 - INFO - Stopping WAMP event_loop
+2025-10-20 14:27:09,294 - INFO - Socket server shutting down
+2025-10-20 14:27:09,296 - INFO - DECS<->VISA stopped
+2025-10-20 14:29:48,459 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 14:29:48,489 - INFO - DECS<->VISA start up
+2025-10-20 14:29:48,501 - INFO - Server listening: localhost:33576
+2025-10-20 14:29:48,530 - INFO - WAMP connection made
+2025-10-20 14:29:48,537 - INFO - Starting WAMP-CRA authentication on realm 'ucss' as user 'API_Controller_1'
+2025-10-20 14:29:48,539 - INFO - Established session: 5347
+2025-10-20 14:29:48,540 - INFO - Attempt to establish a controlling session
+2025-10-20 14:29:48,557 - INFO - Ready to process WAMP RPCs
+2025-10-20 14:29:51,436 - INFO - Server connection: ('127.0.0.1', 57498)
+2025-10-20 14:29:51,465 - INFO - Client disconnected
+2025-10-20 14:30:53,066 - INFO - Leaving WAMP session: wamp.error.goodbye_and_out
+2025-10-20 14:30:53,568 - INFO - Stopping WAMP event_loop
+2025-10-20 14:30:53,873 - INFO - Socket server shutting down
+2025-10-20 14:30:53,874 - INFO - DECS<->VISA stopped
+2025-10-20 14:30:55,191 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 14:30:55,220 - INFO - DECS<->VISA start up
+2025-10-20 14:30:55,233 - INFO - Server listening: localhost:33576
+2025-10-20 14:30:55,243 - INFO - WAMP connection made
+2025-10-20 14:30:55,252 - INFO - Starting WAMP-CRA authentication on realm 'ucss' as user 'API_Controller_1'
+2025-10-20 14:30:55,257 - INFO - Established session: 5349
+2025-10-20 14:30:55,258 - INFO - Attempt to establish a controlling session
+2025-10-20 14:30:55,283 - INFO - Ready to process WAMP RPCs
+2025-10-20 14:30:57,968 - INFO - Server connection: ('127.0.0.1', 60698)
+2025-10-20 14:30:58,005 - INFO - Client disconnected
+2025-10-20 14:31:11,185 - INFO - Server connection: ('127.0.0.1', 59371)
+2025-10-20 14:31:11,199 - INFO - Client disconnected
+2025-10-20 14:31:14,607 - INFO - Leaving WAMP session: wamp.error.goodbye_and_out
+2025-10-20 14:31:15,108 - INFO - Stopping WAMP event_loop
+2025-10-20 14:31:15,223 - INFO - Socket server shutting down
+2025-10-20 14:31:15,224 - INFO - DECS<->VISA stopped
+2025-10-20 14:31:17,273 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 14:31:17,302 - INFO - DECS<->VISA start up
+2025-10-20 14:31:17,314 - INFO - Server listening: localhost:33576
+2025-10-20 14:31:17,322 - INFO - WAMP connection made
+2025-10-20 14:31:17,335 - INFO - Starting WAMP-CRA authentication on realm 'ucss' as user 'API_Controller_1'
+2025-10-20 14:31:17,343 - INFO - Established session: 5351
+2025-10-20 14:31:17,343 - INFO - Attempt to establish a controlling session
+2025-10-20 14:31:17,363 - INFO - Ready to process WAMP RPCs
+2025-10-20 14:31:20,010 - INFO - Server connection: ('127.0.0.1', 50183)
+2025-10-20 14:31:20,056 - INFO - Client disconnected
+2025-10-20 14:43:07,066 - INFO - Leaving WAMP session: wamp.error.goodbye_and_out
+2025-10-20 14:43:07,576 - INFO - Stopping WAMP event_loop
+2025-10-20 14:43:07,784 - INFO - Socket server shutting down
+2025-10-20 14:43:07,786 - INFO - DECS<->VISA stopped
+2025-10-20 15:22:08,108 - INFO - OS is: Windows-11-10.0.26100-SP0
+2025-10-20 15:22:08,316 - INFO - DECS<->VISA start up
+2025-10-20 15:22:08,364 - INFO - Server listening: localhost:33576
+2025-10-20 15:22:08,395 - INFO - WAMP connection made
+2025-10-20 15:22:08,410 - INFO - Starting WAMP-CRA authentication on realm 'ucss' as user 'API_Controller_1'
+2025-10-20 15:22:08,415 - INFO - Established session: 5399
+2025-10-20 15:22:08,415 - INFO - Attempt to establish a controlling session
+2025-10-20 15:22:08,440 - INFO - Ready to process WAMP RPCs
+2025-10-20 15:25:06,892 - INFO - Server connection: ('127.0.0.1', 22428)
+2025-10-20 15:25:06,946 - INFO - Client disconnected
+2025-10-20 15:29:30,606 - INFO - Leaving WAMP session: wamp.error.goodbye_and_out
+2025-10-20 15:29:31,109 - INFO - Stopping WAMP event_loop
+2025-10-20 15:29:31,685 - INFO - Socket server shutting down
+2025-10-20 15:29:31,686 - INFO - DECS<->VISA stopped
